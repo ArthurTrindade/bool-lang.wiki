@@ -1,3 +1,1 @@
-- [Arthur Trindade](https://github.com/ArthurTrindade)
-- [Brian Matheus](https://github.com/BrianMath)
-- [Isabella Machado](https://github.com/isadoutor)
+Made by [Arthur Trindade](https://github.com/ArthurTrindade) + [Brian Matheus](https://github.com/BrianMath) + [Isabella Machado](https://github.com/isadoutor) with ❤️.
