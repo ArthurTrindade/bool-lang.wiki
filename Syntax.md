@@ -1,4 +1,4 @@
-# Here you can learn the language syntax
+# Here you can learn the language's syntax
 
 ## Example:
 ```Python
