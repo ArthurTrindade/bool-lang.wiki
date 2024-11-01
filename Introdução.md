@@ -1,0 +1,1 @@
+# Esta é a wiki sobre a linguagem Bool
