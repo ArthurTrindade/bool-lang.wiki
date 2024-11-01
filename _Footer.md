@@ -1,0 +1,3 @@
+- [Arthur Trindade](https://github.com/ArthurTrindade)
+- [Brian Matheus](https://github.com/BrianMath)
+- [Isabella Machado](https://github.com/isadoutor)
